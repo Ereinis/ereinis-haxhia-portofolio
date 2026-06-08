@@ -1,0 +1,161 @@
+* {
+    margin: 0;
+    font-family: "Fredoka", sans-serif;
+}
+body {
+    margin: 0;
+    min-height: 100vh;
+    background: linear-gradient(to bottom right, rgb(0, 0, 0), rgb(41, 0, 41));
+}
+
+
+
+
+.fuzzy-bubbles-regular {
+  font-family: "Fuzzy Bubbles", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+}
+
+.fuzzy-bubbles-bold {
+  font-family: "Fuzzy Bubbles", sans-serif;
+  font-weight: 700;
+  font-style: normal;
+}
+.fredoka {
+  font-family: "Fredoka", sans-serif;
+
+}
+
+
+
+
+.navsec {
+    background-image: linear-gradient(to bottom right, rgb(0, 0, 0), rgb(22, 22, 22));
+    height: auto;
+    margin: 30px;
+    border-radius: 20px;
+    border: 2px solid rgba(255, 255, 255, 0.45);
+}
+.navsec h1{
+    float: left;
+    color: white;
+    font-size: 20px;
+    font-family: "Fuzzy Bubbles", sans-serif;
+    font-weight: 700;
+    padding: 15px;
+}
+.navsec ul{
+    list-style-type: none;
+    padding: 0px;
+    margin: 0px;
+    overflow: hidden;
+}
+.navsec li{
+    float: right;
+}
+.navsec a{
+    text-decoration: none;
+    font-size: 20px;
+    color: white;
+    padding: 15px;
+    display: block;
+    text-align: center;
+    font-family: "Fuzzy Bubbles", sans-serif;
+    font-weight: 700;
+}
+.navsec a:hover{
+    text-shadow: rgba(237,234,228,0.81) 0px 0px 16px;
+    color: rgb(239, 239, 239);
+}
+
+
+
+
+.aboutme{
+    color: white;
+    text-align: center;
+    background-color: rgb(26, 26, 26);
+    margin-left: 150px;
+    margin-right: 150px;
+    padding-bottom: 20px;
+    border-radius: 20px;
+    -webkit-box-shadow:0px 0px 11px 6px rgba(255,255,255,0.61);
+    -moz-box-shadow: 0px 0px 11px 6px rgba(255,255,255,0.61);
+    box-shadow: 0px 0px 11px 6px rgba(255,255,255,0.61);
+}
+.aboutme h1{
+    font-weight: 700;
+}
+.aboutme p{
+    padding-top: 10px;
+}
+
+
+
+
+
+.projects {
+    margin-top: 100px;
+    color: white;
+    text-align: center;
+}
+.projects h1{
+    margin-top: 20px;
+    color: white;
+}
+.projects .card {
+    border-radius: 20px;
+    -webkit-box-shadow:0px 0px 11px 6px rgba(255,255,255,0.61);
+    -moz-box-shadow: 0px 0px 11px 6px rgba(255,255,255,0.61);
+    box-shadow: 0px 0px 11px 6px rgba(255,255,255,0.61);
+    margin-left: 175px;
+    margin-right: 175px;
+    background-color: rgb(26, 26, 26);
+}
+.projects .card h1{
+    border-bottom: 2px solid rgba(255,255,255,0.61);
+    padding-top: 15px;
+    padding-bottom: 15px;
+}
+.projects .card .card-content{
+    padding-bottom: 10px;
+    padding-top: 15px;
+    color: white;
+    font-weight: 550;
+}
+.projects .card .card-content a{
+    padding-top: 15px;
+    color: white;
+    font-weight: 550;
+}
+.projects .card .card-content p{
+    padding-top: 15px;
+    padding-bottom: 15px;
+}
+
+
+
+
+
+.contact {
+    margin-top: 100px;
+    margin-bottom: 100px;
+    color: white;
+    text-align: center;
+}
+.contact h1{
+    margin-top: 20px;
+    padding-bottom: 20px;
+    color: white;
+}
+
+
+
+.copyright{
+    color: white;
+    font-weight: 400;
+    text-align: center;
+    padding-bottom: 20px;
+    font-size: 15px;
+}
